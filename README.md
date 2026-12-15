@@ -62,3 +62,7 @@ The analysis demonstrates that while privacy policies are legally comprehensive,
 - Course: MSBA 6141 Ethics and Data Privacy (Fall 2023)
 - Instructor: Professor Russell Funk
 - Dataset: Publicly traded company privacy policies (Source: ansgarw/privacy)
+
+## License
+
+My own code and analysis in this repository are released under the [MIT License](LICENSE). Course-provided instructions and starter code remain the instructor's, and the privacy policy dataset (ansgarw/privacy) keeps its own terms.
